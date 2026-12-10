@@ -1,6 +1,6 @@
 # Lab 7 — CLI dojo
 
-Pair: Ibrayev Arman | Date: 06.12.2026
+Pair: Potapov Yaroslav | Date: 06.12.2026
 
 | # | Challenge | Command | Time |
 | 1 | Print the full path of the folder you are in | `cd` | 17.54 |
